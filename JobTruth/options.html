@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JobTruth Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="options-shell">
+      <section class="options-panel">
+        <p class="eyebrow">JobTruth</p>
+        <h1>Backend settings</h1>
+        <p class="muted">Save your Vercel API URL. OpenAI stays secure on the backend and is never stored in Chrome.</p>
+
+        <label for="apiUrl">JobTruth API base URL</label>
+        <input id="apiUrl" type="url" autocomplete="off" placeholder="https://your-project.vercel.app">
+
+        <div class="actions">
+          <button id="save" type="button">Save settings</button>
+          <button id="clear" class="secondary" type="button">Clear URL</button>
+        </div>
+
+        <p id="status" class="status" role="status"></p>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
